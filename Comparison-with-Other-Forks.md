@@ -1,5 +1,5 @@
 
-| Fork Name      | Layer     | Attribute Names Compatible with TDLib / BOT API | Download / Upload Speed |
+| Fork Name      | Layer     | Compatible with BOT API | Download / Upload Speed |
 |----------------|-----------|--------------------------|---------------|
 | Pyroblack      | 199 | No |1|
 | Kurigram       | 200 | No |2|
