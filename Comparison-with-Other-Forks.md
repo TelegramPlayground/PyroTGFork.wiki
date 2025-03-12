@@ -7,5 +7,5 @@
 | PyrogramMod    | 200 | No |4|
 | Pyrofork       | 199 | No |5|
 | Hydrogram | 192 |  Yes |6|
-| Pyrogram (Original) | 158 |  Yes |7|
+| Pyrogram (abandoned) | 158 |  Yes |7|
 
