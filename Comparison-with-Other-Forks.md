@@ -9,3 +9,4 @@
 | [Hydrogram](https://github.com/hydrogram/hydrogram/tree/dev/) | 223 |  Yes |6| >3.9,<=3.13| >3.7,<=3.11|
 | [Pyrogram](https://github.com/pyrogram/pyrogram/tree/master/) (abandoned) | 158 |  Yes |7| >3.7,<=3.11| >3.7,<=3.11|
 
+* Speed comparison was last updated on [June 4, 2025](https://github.com/TelegramPlayground/bmt/tree/ed4a576/out).
