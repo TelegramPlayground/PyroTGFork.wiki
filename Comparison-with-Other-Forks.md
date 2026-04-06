@@ -3,7 +3,7 @@
 |----------------|-----------|--------------------------|---------------|-------------------------|------------------------|
 | [Pyroblack](https://github.com/eyMarv/pyroblack/tree/main/)      | 211 | No |1| >3.9,<=3.13| >3.8,<=3.12|
 | [Kurigram](https://github.com/KurimuzonAkuma/kurigram/tree/dev/)       | 223 | No |2| >3.8,<=3.14| >3.7,<=3.11|
-| [PyroTGFork](https://github.com/TelegramPlayground/pyrogram/tree/dev/)     | 223 | Yes |3| >3.9,<=3.14| >3.7,<=3.14|
+| [PyroTGFork](https://github.com/TelegramPlayground/pyrogram/tree/dev/)     | 224 | Yes |3| >3.9,<=3.14| >3.7,<=3.14|
 | [PyrogramMod](https://github.com/PyrogramMod/PyrogramMod/tree/dev)    | 223 | No |4| >3.9,<=3.13| >3.7,<=3.11|
 | [Pyrofork](https://github.com/Mayuri-Chan/pyrofork/tree/main/)       | 220 | No |5| >3.10,<=3.14| >3.10,<=3.14|
 | [Hydrogram](https://github.com/hydrogram/hydrogram/tree/dev/) | 223 |  Yes |6| >3.9,<=3.13| >3.7,<=3.11|
